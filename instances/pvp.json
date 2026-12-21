@@ -1,0 +1,7 @@
+{
+  "name": "PvP",
+  "minecraft_version": "26.2",
+  "loader": "fabric",
+  "memory_mb": 4096,
+  "mods": ["fabric-api", "sodium", "lithium", "ferrite-core"]
+}

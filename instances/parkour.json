@@ -1,0 +1,7 @@
+{
+  "name": "Parkour",
+  "minecraft_version": "1.21.4",
+  "loader": "fabric",
+  "memory_mb": 3072,
+  "mods": ["fabric-api", "sodium", "lithium"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Speedrun",
+  "minecraft_version": "1.16.1",
+  "loader": "fabric",
+  "memory_mb": 4096,
+  "mods": []
+}
